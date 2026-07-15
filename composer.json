@@ -1,0 +1,16 @@
+{
+    "name": "maria/curso-crud",
+    "autoload": {
+        "psr-4": {
+            "CursoCrud\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Maria Wirth"
+        }
+    ],
+    "require": {
+        "dompdf/dompdf": "^3.1"
+    }
+}

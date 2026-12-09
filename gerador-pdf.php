@@ -9,7 +9,7 @@ use Dompdf\Options;
 
 $options = new Options();
 $options->set('isRemoteEnabled', true);
-$options->set('chroot', 'C:/Users/Maria/Desktop/treinamentos');
+$options->set('chroot', __DIR__);
 $dompdf = new Dompdf($options);
 
 // instantiate and use the dompdf class

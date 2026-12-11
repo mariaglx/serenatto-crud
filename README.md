@@ -2,7 +2,7 @@
 
 Sistema em PHP para o cardápio de um café e bistrô fictício. A página pública mostra os produtos separados entre café da manhã e almoço, e a área administrativa permite cadastrar, editar e excluir produtos e gerar um relatório em PDF.
 
-> Projeto desenvolvido durante os cursos de PHP para web da Alura.
+> Projeto desenvolvido em julho de 2026, durante os cursos de PHP para web da Alura.
 
 ## Funcionalidades
 
